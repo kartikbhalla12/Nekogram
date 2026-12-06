@@ -1,4 +1,12 @@
-# 🐾 Nekogram
+# 🐾 Nekogram (ad-free fork)
+
+Personal fork of [Nekogram/Nekogram](https://github.com/Nekogram/Nekogram) that keeps sponsored messages suppressed and runs a foreground keep-alive service so messages arrive without Google push. A scheduled workflow (`upgrade.yml`) opens a weekly PR merging upstream `main`. Not affiliated with Nekogram or Telegram.
+
+Everything below is the upstream README.
+
+---
+
+## Nekogram
 [![Crowdin](https://badges.crowdin.net/e/a094217ac83905ae1625526d59bba8dc/localized.svg)](https://neko.crowdin.com/nekogram)  
 Nekogram is a third-party Telegram client with not many but useful modifications.
 
